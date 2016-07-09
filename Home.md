@@ -7,6 +7,10 @@
 
 ##Known Issues
 
+###v.1.1.0
+
+As in v.1.0.0
+
 ###v.1.0.0
   
 1. When the user deletes the active tab, the control can't select the tab with the same index value. However, this works is the deleted/selected tab is the last one. The control correctly selects the last tab. 
