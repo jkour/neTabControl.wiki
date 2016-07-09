@@ -7,6 +7,10 @@
 
 ##Known Issues
 
+###v.1.1.1
+
+As in v.1.0.0
+
 ###v.1.1.0
 
 As in v.1.0.0
