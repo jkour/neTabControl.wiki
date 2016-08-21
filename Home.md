@@ -9,8 +9,8 @@
 
 ###v.1.2.0
 
-Access violation on Mac is fixed.
-The rest issues as in v.1.0.0
+Access violation on Mac is fixed.    
+The rest as in v.1.0.0
 
 ###v.1.1.1
 
