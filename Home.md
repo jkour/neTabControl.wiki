@@ -34,7 +34,4 @@ As in v.1.0.0
     end; 
 ```
 
-4. An access violation exception is thrown on Mac OSX when the mouse hovers or clicks on the close image
-
->Temporary Fix: The close image doesn't change
 
